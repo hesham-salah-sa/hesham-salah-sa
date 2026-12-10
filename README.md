@@ -36,11 +36,11 @@ Software Engineer specializing in **.NET**, **Backend Development**, and **DevOp
 <h3 align="left">⚡ GitHub Highlights</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=theitshoo&theme=dark&hide_border=false" alt="theitshoo's GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=hesham-salah-sa&theme=dark&hide_border=false" alt="hesham-salah-sa's GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=theitshoo&theme=dark&hide_border=false&layout=compact" height="180" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hesham-salah-sa&theme=dark&hide_border=false&layout=compact" height="180" alt="Top Languages" />
 </p>
 
 ---
@@ -48,5 +48,5 @@ Software Engineer specializing in **.NET**, **Backend Development**, and **DevOp
 <h3 align="left">🤝 Let's Connect</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/theitshoo"><img src="https://raw.githubusercontent.com/theitshoo/theitshoo/main/docs/assets/Linkedin.svg" width="40" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:hesham.salah.sa@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./docs/assets/Gmail-Dark.svg" /><source media="(prefers-color-scheme: dark)" srcset="./docs/assets/Gmail-Light.svg" /><img src="./docs/assets/Gmail-Light.svg" width="40" alt="Email" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/theitshoo"><picture><source media="(prefers-color-scheme: light)" srcset="./docs/assets/Github-Dark.svg" /><source media="(prefers-color-scheme: dark)" srcset="./docs/assets/Github-Light.svg" /><img src="./docs/assets/Github-Light.svg" width="40" alt="GitHub" /></picture></a>
+  <a href="https://www.linkedin.com/in/hesham-salah-sa"><img src="https://raw.githubusercontent.com/theitshoo/theitshoo/main/docs/assets/Linkedin.svg" width="40" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:hesham.salah.sa@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./docs/assets/Gmail-Dark.svg" /><source media="(prefers-color-scheme: dark)" srcset="./docs/assets/Gmail-Light.svg" /><img src="./docs/assets/Gmail-Light.svg" width="40" alt="Email" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/hesham-salah-sa"><picture><source media="(prefers-color-scheme: light)" srcset="./docs/assets/Github-Dark.svg" /><source media="(prefers-color-scheme: dark)" srcset="./docs/assets/Github-Light.svg" /><img src="./docs/assets/Github-Light.svg" width="40" alt="GitHub" /></picture></a>
 </p>
