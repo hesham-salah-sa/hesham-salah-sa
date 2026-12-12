@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="docs/assets/header.gif?raw=true" alt="Header animation" width="100%" />
-</p>
-
-<p align="center">
   <img src="docs/assets/banner-OpenToWork.svg" alt="Hesham Salah — DevOps &amp; Backend Engineer" width="100%" />
 </p>
 
