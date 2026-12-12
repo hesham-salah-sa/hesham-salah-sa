@@ -1,68 +1,106 @@
-<!-- Save as assets/banner.svg -->
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Professional Profile Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-label="Software Engineer — .NET Developer | DevOps">
   <style>
     :root {
-      /* Darkened Light Theme for better contrast against white pages */
-      --bg-a: #e2e8f0;
-      --bg-b: #cbd5e1;
-      --border: #94a3b8;
-      --text-main: #0f172a;
-      --text-sub: #334155;
-      --accent: #0ea5a1;
-      --grid-line: rgba(15, 23, 42, 0.08);
+      --bg-card: #f4f6f8;
+      --bg-panel: #e9eef3;
+      --stroke-frame: #cbd5e1;
+      --stroke-rule: #94a3b8;
+      --ink-title: #0f172a;
+      --ink-sub: #475569;
+      --accent-a: #c2410c;
+      --accent-b: #0f766e;
+      --hatch: rgba(15, 23, 42, 0.06);
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg-a: #0a0f1a;
-        --bg-b: #111827;
-        --border: rgba(255, 255, 255, 0.05);
-        --text-main: #ffffff;
-        --text-sub: #94a3b8;
-        --accent: #06b6d4;
-        --grid-line: rgba(255, 255, 255, 0.04);
+        --bg-card: #0c0e12;
+        --bg-panel: #13171f;
+        --stroke-frame: #232936;
+        --stroke-rule: #333c4d;
+        --ink-title: #f8fafc;
+        --ink-sub: #94a3b8;
+        --accent-a: #f59e0b;
+        --accent-b: #14b8a6;
+        --hatch: rgba(248, 250, 252, 0.045);
       }
     }
-    text.title { 
-        font-family: 'Fira Code', 'Segoe UI', monospace; 
-        font-weight: 700; 
-        fill: var(--text-main); 
-        letter-spacing: -0.5px; 
+
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif;
+      font-weight: 700;
+      fill: var(--ink-title);
+      letter-spacing: -0.4px;
     }
-    text.subtitle { 
-        font-family: 'Inter', 'Segoe UI', sans-serif; 
-        fill: var(--text-sub); 
-        letter-spacing: 1px; 
+
+    .role-a {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      fill: var(--accent-a);
+      letter-spacing: 0.5px;
+    }
+
+    .role-b {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      fill: var(--accent-b);
+      letter-spacing: 0.5px;
+    }
+
+    .sep {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 13.5px;
+      font-weight: 500;
+      fill: var(--stroke-rule);
     }
   </style>
 
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="var(--bg-a)"/>
-      <stop offset="100%" stop-color="var(--bg-b)"/>
+    <linearGradient id="card-surface" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="var(--bg-panel)" />
+      <stop offset="50%" stop-color="var(--bg-card)" />
+      <stop offset="100%" stop-color="var(--bg-panel)" />
     </linearGradient>
+
+    <pattern id="diag-hatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="var(--hatch)" stroke-width="1" />
+    </pattern>
   </defs>
 
-  <!-- Background with adjusted coordinates and a subtle border to prevent blending -->
-  <rect width="998" height="198" x="1" y="1" rx="4" fill="url(#bg-grad)" stroke="var(--border)" stroke-width="1.5"/>
+  
+  <rect x="0.75" y="0.75" width="998.5" height="98.5" rx="6" fill="url(#card-surface)" stroke="var(--stroke-frame)" stroke-width="1.2" />
 
-  <!-- Structured, minimalist grid for precise framing -->
-  <g stroke="var(--grid-line)" stroke-width="1" fill="none">
-    <path d="M 0 40 L 1000 40 M 0 160 L 1000 160" />
-    <path d="M 250 0 L 250 200 M 750 0 L 750 200" />
+  
+  <rect x="1" y="1" width="175" height="98" rx="6" fill="url(#diag-hatch)" />
+
+  
+  <line x1="210" y1="18" x2="790" y2="18" stroke="var(--stroke-frame)" stroke-width="0.75" opacity="0.65" />
+  <line x1="210" y1="82" x2="790" y2="82" stroke="var(--stroke-frame)" stroke-width="0.75" opacity="0.65" />
+
+  
+  <rect x="14" y="24" width="3" height="52" rx="1.5" fill="var(--accent-a)" />
+  <rect x="983" y="24" width="3" height="52" rx="1.5" fill="var(--accent-b)" />
+
+  
+  <g stroke="var(--stroke-rule)" stroke-width="1">
+    <line x1="192" y1="50" x2="268" y2="50" />
+    <circle cx="192" cy="50" r="2.2" fill="var(--accent-a)" />
+    <line x1="732" y1="50" x2="808" y2="50" />
+    <circle cx="808" cy="50" r="2.2" fill="var(--accent-b)" />
   </g>
 
-  <!-- Perfectly Centered Text -->
-  <text class="title" x="500" y="105" font-size="40" text-anchor="middle">
-    Software Engineer
-  </text>
   
-  <text class="subtitle" x="500" y="145" font-size="25" text-anchor="middle">
-    Backend (.NET) | DevOps
-  </text>
-  
-  <!-- Subtle accent dots aligning with the grid intersections -->
-  <circle cx="250" cy="40" r="2.5" fill="var(--accent)" opacity="0.8"/>
-  <circle cx="750" cy="40" r="2.5" fill="var(--accent)" opacity="0.8"/>
-  <circle cx="250" cy="160" r="2.5" fill="var(--accent)" opacity="0.8"/>
-  <circle cx="750" cy="160" r="2.5" fill="var(--accent)" opacity="0.8"/>
+  <g text-anchor="middle">
+    <text class="title" x="500" y="43" font-size="27.5">
+      Software Engineer
+    </text>
+
+    <text x="500" y="70">
+      <tspan class="role-a">.NET Developer</tspan>
+      <tspan class="sep" dx="9">|</tspan>
+      <tspan class="role-b" dx="9">DevOps</tspan>
+    </text>
+  </g>
 </svg>
