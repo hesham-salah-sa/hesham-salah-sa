@@ -1,27 +1,27 @@
 <p align="center">
-  <img src="docs/assets/header.gif?raw=true" alt="Header animation"/>
+  <img src="docs/assets/header.gif?raw=true" alt="Header animation" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/theitshoo/theitshoo/blob/main/docs/assets/banner.svg" alt="Hesham Salah — DevOps &amp; Backend Engineer" style="max-width:100%; height:auto; border-radius:12px;">
+  <img src="docs/assets/banner-OpenToWork.svg" alt="Hesham Salah — DevOps &amp; Backend Engineer" width="100%" />
 </p>
-
-
-<h3 align="left">👋 About Me</h3>
-
-Software Engineer specializing in **.NET**, **Backend Development**, and **DevOps**.
-
-- 🔹 Build and maintain web applications using **ASP.NET Core (API & MVC)**, **C#**, **Entity Framework Core**, **LINQ**, and **SQL Server**.
-- 🔹 Familiar with frontend development using **HTML**, **CSS**, and **Vanilla JavaScript**.
-- 🔹 Experienced in **application deployment**, **Docker**, **Kubernetes**, **Linux**, **CI/CD**, and **production environments**.
-- 🔹 Knowledge of **Dapper**, **ADO.NET**, **MongoDB**, and **Redis**.
 
 ---
 
-<h3 align="left">💻 View My CV</h3>
+## 👋 About Me
+
+Software Engineer focused on **.NET** development, with hands-on project experience building full-stack applications—particularly backend services and RESTful APIs. I apply software architecture and design principles across backend development, while exploring cloud and DevOps practices and using AI-assisted development techniques. I also maintain familiarity with frontend development to bring systems together.
 
 <p align="center">
-  <a href="https://drive.google.com/drive/folders/1VjpfgUMK0M4W3206QnDQLbEC4sV4rrJq?usp=sharing">
+  <img src="./docs/assets/skills.svg" alt="Solar System Orbit Around Software Engineer" width="100%" />
+</p>
+
+---
+
+## 💻 View My CV
+
+<p align="center">
+  <a href="https://drive.google.com/drive/folders/1VjpfgUMK0M4W3206QnDQLbEC4sV4rrJq?usp=sharing" target="_blank" rel="noopener noreferrer">
     <img
       src="./docs/assets/google-drive-cv.svg"
       alt="View My CV on Google Drive"
@@ -33,13 +33,11 @@ Software Engineer specializing in **.NET**, **Backend Development**, and **DevOp
 
 ---
 
-<h3 align="left">⚡ GitHub Highlights</h3>
+## ⚡ GitHub Highlights
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=hesham-salah-sa&theme=dark&hide_border=false" alt="hesham-salah-sa's GitHub streak" />
-</p>
-
-<p align="center">
+  <br />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hesham-salah-sa&theme=dark&hide_border=false&layout=compact" height="180" alt="Top Languages" />
 </p>
 
