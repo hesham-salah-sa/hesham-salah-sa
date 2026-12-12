@@ -6,7 +6,7 @@
 
 ## 👋 About Me
 
-Software Engineer focused on **.NET** development, with hands-on project experience building full-stack applications—particularly backend services and RESTful APIs. I apply software architecture and design principles across backend development, while exploring cloud and DevOps practices and using AI-assisted development techniques. I also maintain familiarity with frontend development to bring systems together.
+Software Engineer focused on **.NET** development, with hands-on project experience building full-stack applications, particularly backend services and RESTful APIs. I apply software architecture and design principles across backend development, while exploring cloud and DevOps practices and using AI-assisted development techniques. I also maintain familiarity with frontend development to bring systems together.
 
 <p align="center">
   <img src="./docs/assets/skills.svg" alt="Solar System Orbit Around Software Engineer" width="100%" />
