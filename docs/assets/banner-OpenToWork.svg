@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="80" viewBox="0 0 1000 80" role="img" aria-label="Software Engineer — .NET Developer (Open to Work) | DevOps (International Relocation)">
+  <style>
+    :root {
+      --base-bg: #eef2ff;
+      --frame: #cbd5e1;
+      --ink: #0f172a;
+      --sep: #64748b;
+      --cool-fill: rgba(56, 189, 248, 0.16);
+      --cool-stroke: rgba(2, 132, 199, 0.32);
+      --cool-text: #0369a1;
+      --warm-fill: rgba(251, 146, 60, 0.16);
+      --warm-stroke: rgba(234, 88, 12, 0.32);
+      --warm-text: #c2410c;
+      --otw-dot: #059669;
+      --otw-bg: rgba(16, 185, 129, 0.12);
+      --otw-stroke: rgba(5, 150, 105, 0.35);
+      --reloc-dot: #d97706;
+      --reloc-bg: rgba(245, 158, 11, 0.12);
+      --reloc-stroke: rgba(217, 119, 6, 0.35);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --base-bg: #070b14;
+        --frame: #1e293b;
+        --ink: #f8fafc;
+        --sep: #64748b;
+        --cool-fill: rgba(56, 189, 248, 0.11);
+        --cool-stroke: rgba(56, 189, 248, 0.28);
+        --cool-text: #7dd3fc;
+        --warm-fill: rgba(251, 191, 36, 0.11);
+        --warm-stroke: rgba(251, 191, 36, 0.28);
+        --warm-text: #fcd34d;
+        --otw-dot: #34d399;
+        --otw-bg: rgba(52, 211, 153, 0.12);
+        --otw-stroke: rgba(52, 211, 153, 0.35);
+        --reloc-dot: #fbbf24;
+        --reloc-bg: rgba(251, 191, 36, 0.12);
+        --reloc-stroke: rgba(251, 191, 36, 0.35);
+      }
+    }
+
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif;
+      font-weight: 700;
+      fill: var(--ink);
+      letter-spacing: -0.4px;
+    }
+
+    .role-cool {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: var(--cool-text);
+      letter-spacing: 0.5px;
+    }
+
+    .role-warm {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: var(--warm-text);
+      letter-spacing: 0.5px;
+    }
+
+    .pipe {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 13px;
+      fill: var(--sep);
+    }
+
+    .badge-kicker {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 7.5px;
+      font-weight: 600;
+      fill: var(--sep);
+      letter-spacing: 1.1px;
+    }
+
+    .badge-main {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    @keyframes beacon-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    @keyframes halo-pulse {
+      0%, 100% { opacity: 0.32; }
+      50% { opacity: 0.08; }
+    }
+
+    .beacon-core { animation: beacon-pulse 2.4s ease-in-out infinite; }
+    .beacon-ring { animation: halo-pulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <radialGradient id="cool-orb" cx="22%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="var(--cool-fill)" />
+      <stop offset="100%" stop-color="transparent" />
+    </radialGradient>
+    <radialGradient id="warm-orb" cx="78%" cy="50%" r="35%">
+      <stop offset="0%" stop-color="var(--warm-fill)" />
+      <stop offset="100%" stop-color="transparent" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect x="0.75" y="0.75" width="998.5" height="78.5" rx="8" fill="var(--base-bg)" stroke="var(--frame)" stroke-width="1.2" />
+
+  
+  <rect x="1" y="1" width="998" height="78" rx="8" fill="url(#cool-orb)" />
+  <rect x="1" y="1" width="998" height="78" rx="8" fill="url(#warm-orb)" />
+
+  
+  <rect x="20" y="12" width="314" height="56" rx="7" fill="var(--cool-fill)" stroke="var(--cool-stroke)" stroke-width="1" />
+
+  
+  <g transform="translate(72, 23)">
+    <rect x="0" y="0" width="190" height="34" rx="7" fill="var(--otw-bg)" stroke="var(--otw-stroke)" stroke-width="1" />
+    <circle class="beacon-ring" cx="69" cy="10.5" r="4.2" fill="var(--otw-dot)" />
+    <circle class="beacon-core" cx="69" cy="10.5" r="1.9" fill="var(--otw-dot)" />
+    <text class="badge-kicker" x="78" y="13">STATUS</text>
+    <text class="badge-main" x="95" y="25.5" text-anchor="middle" fill="var(--otw-dot)">OPEN TO WORK</text>
+  </g>
+
+  
+  <rect x="666" y="12" width="314" height="56" rx="7" fill="var(--warm-fill)" stroke="var(--warm-stroke)" stroke-width="1" />
+
+  
+  <g transform="translate(738, 23)">
+    <rect x="0" y="0" width="190" height="34" rx="7" fill="var(--reloc-bg)" stroke="var(--reloc-stroke)" stroke-width="1" />
+    <circle class="beacon-ring" cx="56" cy="10.5" r="4.2" fill="var(--reloc-dot)" />
+    <circle class="beacon-core" cx="56" cy="10.5" r="1.9" fill="var(--reloc-dot)" />
+    <text class="badge-kicker" x="65" y="13">RELOCATION</text>
+    <text class="badge-main" x="95" y="25.5" text-anchor="middle" fill="var(--reloc-dot)">INTERNATIONAL RELOCATION</text>
+  </g>
+
+  
+  <rect x="314" y="15" width="372" height="50" rx="6" fill="var(--base-bg)" fill-opacity="0.72" stroke="var(--frame)" stroke-width="1" />
+
+  
+  <g text-anchor="middle">
+    <text class="title" x="500" y="36" font-size="24">
+      Software Engineer
+    </text>
+    <text x="500" y="56">
+      <tspan class="role-cool">.NET Developer</tspan>
+      <tspan class="pipe" dx="9">|</tspan>
+      <tspan class="role-warm" dx="9">DevOps</tspan>
+    </text>
+  </g>
+</svg>
