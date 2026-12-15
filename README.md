@@ -32,7 +32,9 @@ Software Engineer focused on **.NET** development, with hands-on project experie
 ## ⚡ GitHub Highlights
 
 <p align="center">
+  <!--
   <img src="https://streak-stats.demolab.com/?user=hesham-salah-sa&theme=dark&hide_border=false" alt="hesham-salah-sa's GitHub streak" />
+  --> 
   <br />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hesham-salah-sa&theme=dark&hide_border=false&layout=compact" height="180" alt="Top Languages" />
 </p>
